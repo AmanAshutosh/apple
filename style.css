@@ -1,0 +1,173 @@
+@font-face {
+    font-family: seb;
+    src: url(./SF-Pro-Display-Light.otf);
+}
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'seb';
+}
+html,
+body  {
+      height: 100%;
+      width: 100%;
+      font-style: normal;
+}
+
+
+#nav {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: #1d1d1d;
+}
+
+#nav a{
+    font-weight: 300;
+    color: white;
+    text-decoration: none;
+}
+
+#hero{
+    height: 80%;
+    width: 100%;
+    background-image: url(./iphonehero.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#hero h1{
+    color: white;
+    text-align: center;
+    font-size: 60px;
+    padding-top: 50px;
+}
+#hero h5{
+    font-weight: 300;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding-top: 10px;
+}
+
+#links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+button{
+    font-weight: 300;
+    font-size: 20px;
+    color: white;
+    background-color: #0070e4;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+#buy{
+    padding: 10px 20px;
+    background-color: transparent;
+    color: #0070e4;
+    border: 1px solid #0070e4;
+}
+
+#air{
+    height: 80%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_large_2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#air h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 60px;
+    padding-top: 50px;
+}
+#air h5{
+    font-weight: 300;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 30px;
+    padding-top: 10px;
+}
+
+#magic{
+    height: 80%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17/hero_iphone_17__c5vvimu9a20y_large_2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#magic h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 60px;
+    padding-top: 40px;
+}
+#magic h5{
+    font-weight: 300;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 30px;
+    padding-top: 10px;
+}
+
+#double{
+    height: 80%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around
+}
+
+#watch{
+ height: 80%;
+    width: 100%;
+    background-image: url(./watch.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#airpod{
+ height: 80%;
+    width: 100%;
+    background-image: url(./airpod.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#watch h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 30px;
+    padding-top: 40px;
+}
+#watch h5{
+    font-weight: 300;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+#airpod h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 30px;
+    padding-top: 40px;
+}
+#airpod h5{
+    font-weight: 300;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 20px;
+    padding-top: 10px;
+}
